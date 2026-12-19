@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌿 FoodBridge
 
 A food donation and redistribution platform. Donors (restaurants, hotels, hostels, event organisers, individuals) list surplus food, and NGOs / volunteers request and collect it before it goes to waste.
@@ -181,3 +182,12 @@ See [`CODE0_LOG.md`](./CODE0_LOG.md). It is a template: fill it in **only** with
 
 ## Future scope
 JWT login with passwords, email verification and NGO verification (documents / admin approval), notifications (email / SMS / WhatsApp), map and distance-based search, photo upload, ratings, pagination, background expiry job, MongoDB transactions, automated tests (Jest + Supertest, Playwright), deployment (Render / Vercel).
+=======
+# FoodBridge
+FoodBridge is a MERN weFoodBridge is a food donation and redistribution platform built with MongoDB Atlas, Express.js, React (Vite) and Node.js. Donors such as restaurants, hotels, hostels and individuals list surplus food with quantity, best-before time and pickup details. NGOs and volunteers browse, search and filter the listings, then request the quantity they can collect. The donor accepts or rejects each request, and both sides confirm the pickup so the donation is marked Completed.
+
+The app blocks invalid input, requests above the available quantity, duplicate active requests and expired food. Accepting a request uses atomic database updates, so two requests cannot take the same quantity. Dashboard numbers are calculated from the database. Roles are chosen through a labelled demo selector, not real login, and NGOs are not verified. Real authentication is listed as future scope.
+
+Tech stack (one line):
+React, Vite, React Router, Axios, plain CSS · Node.js, Express, Mongoose · MongoDB Atlas · REST APIsb app that connects food donors with NGOs and volunteers to reduce food waste.
+>>>>>>> f74f032e616f0a14fea728ee1afbdbaabdeb0eae
