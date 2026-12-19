@@ -1,0 +1,13 @@
+{
+  "name": "foodbridge",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "setup": "npm install --prefix client && npm install --prefix server",
+    "dev": "concurrently --kill-others --names API,WEB \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
